@@ -487,10 +487,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "fab",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Gmeter_IHH.step",
       "svg": "",
       "vrml": ""
     },
